@@ -82,9 +82,13 @@ App móvil híbrida para Android orientada a la operación integral de un restau
 
 ---
 
-## Formación
+## Sobre mí
 
-- **Tecnicatura Universitaria en Programación** — Universidad Tecnológica Nacional, Facultad Regional Avellaneda (UTN-FRA) ·
+- **Técnico Universitario en Programación** — Universidad Tecnológica Nacional (UTN), Facultad Regional Avellaneda. Egresado en 2026 *(título en trámite)*.
+- Desarrollo aplicaciones web y móviles completas, desde el modelado de datos hasta el despliegue en producción: **Angular + TypeScript** (e **Ionic**) en el frontend, y **NestJS + MongoDB**, **Node.js + Express + MySQL** o **Supabase (PostgreSQL)** en el backend.
+- Experiencia práctica en **APIs REST, autenticación JWT (Guards e Interceptors), Aggregation Pipelines, Row Level Security, Realtime, PWAs, generación/escaneo de QR y pruebas unitarias con Vitest**.
+- Trabajo colaborativo con **Git y GitHub** (ramas por sprint/funcionalidad, Pull Requests y entregas iterativas) y base sólida en **Python (análisis de datos), Java (POO) y patrones de diseño**.
+- **Abierto a oportunidades** como Desarrollador Full-Stack, Backend o Frontend Junior.
 
 ---
 
