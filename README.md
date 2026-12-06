@@ -7,10 +7,10 @@
 </p>
 
 <div align="center">
-  <a href="https://www.linkedin.com/" target="_blank">
+  <a href="https://www.linkedin.com/in/ezequiel-zapata-b09898426/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:tuemail@gmail.com">
+  <a href="ezequielzapata71@gmail.com">
     <img src="https://img.shields.io/badge/Email-24292F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </div>
@@ -57,3 +57,44 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+
+---
+
+## Proyectos Destacados
+
+### [ChatFlow — Red Social Full-Stack](https://github.com/Ezequielzap/chatflow-red-social) · [Demo en vivo](https://chatflow-red-social.vercel.app/)
+Aplicación web progresiva (**PWA**) de red social desplegada en producción (Vercel + Render).
+- **Backend (NestJS + MongoDB Atlas):** API REST modular, autenticación stateless con JWT (`JwtAuthGuard`, `AdminGuard`, decorador `@UsuarioActual`), carga de imágenes por streams en Cloudinary con rollback, baja lógica y 3 **Aggregation Pipelines** para métricas por rango de fechas.
+- **Frontend (Angular + Signals):** Reactividad con Signals, interceptor HTTP (`Bearer token`), control de expiración/refresco de sesión, pipes y directivas personalizadas (estructurales y de atributo) y dashboard analítico con **Chart.js**.
+
+### [CineFlow — Sistema de Gestión y Venta de Cine](https://github.com/Ezequielzap/cineflow-app) · [Demo en vivo](https://cineflow-app.vercel.app/)
+Plataforma integral de boletería, confitería y administración de complejos cinematográficos.
+- **Tiempo Real y Concurrencia:** Mapa interactivo de 20 filas (estándar, accesible y VIP) sincronizado en vivo con **Supabase Realtime (PostgreSQL)**, algoritmo anti-butacas huérfanas y buffer automático de 30 minutos de limpieza entre funciones.
+- **Ticketing y Operación:** Emisión automática de comprobantes en **PDF con código QR** (`jsPDF` + `qrcode`), terminal de empleado con escáner QR por cámara (`html5-qrcode`), reportes exportables a PDF/Excel (BOM UTF-8) y pruebas unitarias con **Vitest**.
+
+### [Futbol Heritage — Tienda Online Full-Stack](https://github.com/Ezequielzap/futbol-heritage)
+Aplicación e-commerce cliente-servidor desarrollada de forma colaborativa sobre base de datos relacional **MySQL**.
+- **Backend (Node.js + Express 5 + EJS):** Arquitectura MVC, pool de conexiones con `mysql2/promise`, autenticación con `bcrypt` y `express-session`, API REST (`/api/products`, `/api/users`, `/api/sales`) y panel administrativo renderizado en servidor (`/dashboard`).
+
+### ATAE — Aplicación Móvil de Restaurante *(Proyecto en equipo)*
+App móvil híbrida para Android orientada a la operación integral de un restaurante multi-rol (clientes, mozos, cocina, barra y administración).
+- **Stack Mobile:** Construida con **Ionic 9, Angular y Capacitor 8**, integrando cámara nativa y escáner QR (**MLKit**) para gestión de mesas, flujo de pedidos en tiempo real sobre **Supabase** y gráficos de métricas con Chart.js.
+
+---
+
+## Formación
+
+- **Tecnicatura Universitaria en Programación** — Universidad Tecnológica Nacional, Facultad Regional Avellaneda (UTN-FRA) ·
+
+---
+
+## Contacto
+
+<p>
+  <a href="https://www.linkedin.com/in/ezequiel-zapata-b09898426/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="ezequielzapata71@gmail.com">
+    <img src="https://img.shields.io/badge/Email-24292F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
