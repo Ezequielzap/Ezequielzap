@@ -13,6 +13,9 @@
   <a href="mailto:ezequielzapata71@gmail.com">
     <img src="https://img.shields.io/badge/Email-24292F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
+    <a href="https://portfolio-ezequiel-zapata.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-D97742?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
 </div>
 
 ---
@@ -107,5 +110,8 @@ App móvil híbrida para Android orientada a la operación integral de un restau
   </a>
   <a href="mailto:ezequielzapata71@gmail.com">
     <img src="https://img.shields.io/badge/Email-24292F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+    <a href="https://portfolio-ezequiel-zapata.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-D97742?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
 </p>
