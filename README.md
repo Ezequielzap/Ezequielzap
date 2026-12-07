@@ -1,16 +1,16 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:0d1b2a,100:1b3a6b&height=175&section=header&text=Hern%C3%A1n%20Ezequiel%20Zapata&fontSize=40&fontColor=ffffff&fontAlignY=42&desc=Full-Stack%20Developer&descAlignY=68&descSize=19" alt="Banner Hernán Ezequiel Zapata" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:0d1b2a,100:1b3a6b&height=175&section=header&text=Ezequiel%20Hern%C3%A1n%20Zapata&fontSize=40&fontColor=ffffff&fontAlignY=42&desc=Full-Stack%20%C2%B7%20Systems%20Analysis%20%C2%B7%20Data&descAlignY=68&descSize=18" alt="Banner Ezequiel Hernán Zapata" />
 </div>
 
 <p align="center">
-  <code>Angular</code> • <code>TypeScript</code> • <code>NestJS</code> • <code>Node.js</code> • <code>MongoDB</code> • <code>PostgreSQL</code>
+  <code>Angular</code> • <code>TypeScript</code> • <code>NestJS</code> • <code>Node.js</code> • <code>Python</code> • <code>FastAPI</code> • <code>Docker</code> • <code>SQL / NoSQL</code>
 </p>
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/ezequiel-zapata-b09898426/" target="_blank">
+  <a href="https://www.linkedin.com/in/hernan-ezequiel-zapata/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="ezequielzapata71@gmail.com">
+  <a href="mailto:ezequielzapata71@gmail.com">
     <img src="https://img.shields.io/badge/Email-24292F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </div>
@@ -35,25 +35,31 @@
 
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
 ![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
 
-**Bases de Datos & Cloud**
+**Bases de Datos, Contenedores & Cloud**
 
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
 
-**Datos, Otros Lenguajes & Herramientas**
+**Datos, Testing & Herramientas**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
@@ -61,6 +67,11 @@
 ---
 
 ## Proyectos Destacados
+
+### [DataClean — Auditoría, Limpieza y Regresión Lineal de Datos](https://github.com/Ezequielzap/dataclean) · [Demo en vivo](https://dataclean-gamma.vercel.app/) · [API Docs](https://dataclean-backend-61u0.onrender.com/docs)
+Plataforma web Full-Stack de análisis y limpieza de datos desplegada en producción (Vercel + Render con Docker).
+- **Backend (Python + FastAPI + Docker):** API REST documentada con Swagger y validada con Pydantic y **Pytest**; auditoría estadística con **Pandas y SciPy** (puntaje de calidad 0–100%, detección de nulos, duplicados y outliers por IQR / Z-Score), limpieza en orden estadístico riguroso con exportación CSV UTF-8 BOM para Excel y **Regresión Lineal Múltiple en Scikit-learn** (`R²`, `MAE`, `RMSE` y predicción en vivo).
+- **Frontend (Angular 22 + Signals + Chart.js):** Carga por Drag & Drop de archivos `.csv` y `.xlsx`, vista previa de filas con resaltado de celdas nulas, comparativo interactivo Antes/Después, histogramas dinámicos y gráfico *Valor Real vs. Predicción*.
 
 ### [ChatFlow — Red Social Full-Stack](https://github.com/Ezequielzap/chatflow-red-social) · [Demo en vivo](https://chatflow-red-social.vercel.app/)
 Aplicación web progresiva (**PWA**) de red social desplegada en producción (Vercel + Render).
@@ -72,10 +83,6 @@ Plataforma integral de boletería, confitería y administración de complejos ci
 - **Tiempo Real y Concurrencia:** Mapa interactivo de 20 filas (estándar, accesible y VIP) sincronizado en vivo con **Supabase Realtime (PostgreSQL)**, algoritmo anti-butacas huérfanas y buffer automático de 30 minutos de limpieza entre funciones.
 - **Ticketing y Operación:** Emisión automática de comprobantes en **PDF con código QR** (`jsPDF` + `qrcode`), terminal de empleado con escáner QR por cámara (`html5-qrcode`), reportes exportables a PDF/Excel (BOM UTF-8) y pruebas unitarias con **Vitest**.
 
-### [Futbol Heritage — Tienda Online Full-Stack](https://github.com/Ezequielzap/futbol-heritage)
-Aplicación e-commerce cliente-servidor desarrollada de forma colaborativa sobre base de datos relacional **MySQL**.
-- **Backend (Node.js + Express 5 + EJS):** Arquitectura MVC, pool de conexiones con `mysql2/promise`, autenticación con `bcrypt` y `express-session`, API REST (`/api/products`, `/api/users`, `/api/sales`) y panel administrativo renderizado en servidor (`/dashboard`).
-
 ### ATAE — Aplicación Móvil de Restaurante *(Proyecto en equipo)*
 App móvil híbrida para Android orientada a la operación integral de un restaurante multi-rol (clientes, mozos, cocina, barra y administración).
 - **Stack Mobile:** Construida con **Ionic 9, Angular y Capacitor 8**, integrando cámara nativa y escáner QR (**MLKit**) para gestión de mesas, flujo de pedidos en tiempo real sobre **Supabase** y gráficos de métricas con Chart.js.
@@ -85,20 +92,20 @@ App móvil híbrida para Android orientada a la operación integral de un restau
 ## Sobre mí
 
 - **Técnico Universitario en Programación** — Universidad Tecnológica Nacional (UTN), Facultad Regional Avellaneda. Egresado en 2026 *(título en trámite)*.
-- Desarrollo aplicaciones web y móviles completas, desde el modelado de datos hasta el despliegue en producción: **Angular + TypeScript** (e **Ionic**) en el frontend, y **NestJS + MongoDB**, **Node.js + Express + MySQL** o **Supabase (PostgreSQL)** en el backend.
-- Experiencia práctica en **APIs REST, autenticación JWT (Guards e Interceptors), Aggregation Pipelines, Row Level Security, Realtime, PWAs, generación/escaneo de QR y pruebas unitarias con Vitest**.
-- Trabajo colaborativo con **Git y GitHub** (ramas por sprint/funcionalidad, Pull Requests y entregas iterativas) y base sólida en **Python (análisis de datos), Java (POO) y patrones de diseño**.
-- **Abierto a oportunidades** como Desarrollador Full-Stack, Backend o Frontend Junior.
+- Desarrollo aplicaciones web y móviles de punta a punta: **Angular + TypeScript** (e **Ionic**) en el frontend, y **NestJS + MongoDB**, **Python + FastAPI + Docker**, **Node.js + Express + MySQL** o **Supabase (PostgreSQL)** en el backend.
+- Formación práctica en **Análisis Funcional de Sistemas** (relevamiento de requerimientos, UML, Casos de Uso, Diagramas de Interacción/Estado, Patrones GoF, DDD y Refactoring), **Gestión de Proyectos IT** (Stakeholders, Business Cases, EVM, VAN/TIR) y **Análisis de Datos** (Python, Pandas, NumPy, SciPy, Scikit-learn y R).
+- Experiencia en **APIs REST, autenticación JWT, Aggregation Pipelines, Realtime, PWAs, generación/escaneo de QR, contenedorización con Docker y testing automatizado con Vitest y Pytest**.
+- **Abierto a oportunidades Junior** en Desarrollo Full-Stack / Backend / Frontend, Análisis Funcional de Sistemas, Análisis de Datos o Gestión de Proyectos IT.
 
 ---
 
 ## Contacto
 
 <p>
-  <a href="https://www.linkedin.com/in/ezequiel-zapata-b09898426/" target="_blank">
+  <a href="https://www.linkedin.com/in/hernan-ezequiel-zapata/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="ezequielzapata71@gmail.com">
+  <a href="mailto:ezequielzapata71@gmail.com">
     <img src="https://img.shields.io/badge/Email-24292F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
